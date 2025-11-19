@@ -1,0 +1,11 @@
+#import keyword
+#print(keyword.kwlist)
+print('hello \nram')
+print("*\n**\n***\n****\n*****")
+print("           _")
+print("          /_)")
+print("   .-^^^-/ /")
+print("__/       /")
+print("<__.|_|-|_|")
+print("*********\n *******\n  *****\n   ***\n    *")
+print("    *\n   ***\n  *****\n *******\n  *****\n   ***\n    *")
